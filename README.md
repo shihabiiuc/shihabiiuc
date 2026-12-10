@@ -2,20 +2,20 @@
 
 > Building fast, SEO-friendly, and reliable websites since 2016.
 
-## I Build Jamstack & Headless Websites that Loads Instantly
+## I Build Jamstack & Headless Websites That Load Instantly
 
-I'm Shihab, a freelance web developer. I build high performing websites in two main ways-
+I'm Shihab, a freelance web developer. I build high-performance websites in two main ways:
 
-1. **Jamstack** — A modern web development architecture. I heavily use _Astro, Hugo, Jekyll, Gatsby, & Next.js._
-2. **Headless CMS** — It's extended version of the Jamstack. In this architecture, you still use a **back-end dashboard** such as **WordPress, Sanity, Strapi** and the front-end is powered by a Jamstack framework.
+1. **Jamstack** — A modern web architecture where pages are pre-built and served from a global CDN. I mainly use _Astro, Next.js, Hugo, Jekyll, and Gatsby._
+2. **Headless CMS** — An extension of the Jamstack approach. You keep a familiar **content dashboard** such as **WordPress, Sanity, or Strapi**, while a Jamstack framework powers the front end.
 
-### Why Use These Technologies?
+### Why These Technologies?
 
-It is almost impossible to make a slow websites using these technologies. These are fast by born and mostly **opinionated**.
+These frameworks are **fast by design**, so performance starts high instead of being patched in later. They're also opinionated in a good way, which keeps projects clean and easy to maintain.
 
-_This approach gives you additional benefits in **SEO, User Experience**, and it reduces your hosting cost._
+_The result: better **SEO**, a smoother **user experience**, and lower hosting costs._
 
-## These Are Things I Enjoy Working With — Technology Stack
+## Technology Stack — Tools I Enjoy Working With
 
 ### Frontend & Modern Web
 
@@ -55,7 +55,14 @@ _This approach gives you additional benefits in **SEO, User Experience**, and it
 
 ![Expected website performance I aim for](./public/expected-performance.png "Expected Standards I Aim For")
 
-_These metrics are not just technical achievements. They translate directly into better SEO, a better user experience, and stronger conversion rates._
+_These numbers aren't just technical wins. They lead directly to better SEO, a better user experience, and higher conversion rates._
+
+## Products I've Built
+
+Beyond client work, I build and sell ready-to-use products for businesses and developers:
+
+- 🎨 **Premium Astro themes** for roofers, pool service companies, dentists, financial advisors, and 3D visualization studios — [store.shihabiiuc.com](https://store.shihabiiuc.com/)
+- 🔌 **Free WordPress plugins** published on WordPress.org — [profiles.wordpress.org/shihab0915](https://profiles.wordpress.org/shihab0915/)
 
 ## Tutorials & Videos
 
@@ -69,7 +76,7 @@ I've written **300+ web development tutorials** and created **70+ videos** that 
 - Construction, roofing, and renovation companies
 - Real estate and property management businesses
 - Interior designers
-- Therapists, counsellors, and life coaches
+- Therapists, counselors, and life coaches
 - Leadership consultants, keynote speakers, authors, and writers
 - Marketing, media, and lead generation agencies
 - Aesthetic and beauty clinics
@@ -77,13 +84,14 @@ I've written **300+ web development tutorials** and created **70+ videos** that 
 - Language institutes and overseas recruitment agencies
 - Apparel sourcing companies
 
-Each project is different, but the goal is always the same: build a website that represents the client well and performs reliably.
+Every project is different, but the goal stays the same: a website that represents the client well and performs reliably.
 
 ## Let's Work Together
 
-If you need a fast, technically solid website, or help fixing or speeding up your current one, I'd be happy to hear about your project. Currently, working on Upwork and please contact me there.
+Need a fast, technically solid website, or help fixing or speeding up your current one? I'd love to hear about your project. I currently take on new projects through Upwork, so please reach out there.
 
-💼 Upwork: [upwork.com/freelancers/shihabiiuc](https://www.upwork.com/freelancers/shihabiiuc)
+- 💼 Upwork: [upwork.com/freelancers/shihabiiuc](https://www.upwork.com/freelancers/shihabiiuc)
+- ✉️ Email: [hello@shihabiiuc.com](mailto:hello@shihabiiuc.com)
 
-Thank you,
+Thank you,<br>
 Shihab
